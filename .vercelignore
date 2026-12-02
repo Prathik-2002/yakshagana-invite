@@ -1,0 +1,4 @@
+# deploy only the invite page and its photo
+card.html
+*.png
+.gitignore

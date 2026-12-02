@@ -1,3 +1,5 @@
 # local-only: printable card source and exported images
 card.html
 *.png
+
+.vercel
